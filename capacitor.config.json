@@ -1,0 +1,6 @@
+{
+  "appId": "com.johan.intranetbbva",
+  "appName": "Intranet BBVA",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
